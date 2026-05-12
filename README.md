@@ -11,6 +11,15 @@ Ollama или любую внешнюю — OpenAI / Anthropic / Gemini / OpenRo
 
 ---
 
+## Скриншоты
+<img width="1247" height="820" alt="image" src="https://github.com/user-attachments/assets/89956d4c-8c9c-4c17-bd6e-b84527ace88f" />
+
+---
+
+<img width="1237" height="821" alt="image" src="https://github.com/user-attachments/assets/5dd5ef7d-2253-4027-ae37-afa6f777b03f" />
+
+---
+
 ## Возможности
 
 - Поиск по нескольким запросам с дедупликацией.
