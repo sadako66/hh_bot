@@ -1,5 +1,10 @@
 # hh_bot
 
+[![Python](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
+[![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+[![AI](https://img.shields.io/badge/AI-OpenAI%2FGemini%2FOllama-orange.svg)]()
+[![Platform](https://img.shields.io/badge/platform-Windows%2FLinux%2FmacOS-lightgrey.svg)]()
+
 Десктоп-бот для автоматических откликов на hh.ru с AI-сопроводительными.
 
 Бот сам ищет вакансии по твоим запросам, анализирует их через AI (локальную
